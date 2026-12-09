@@ -1,33 +1,32 @@
 {
-  "latest_version": "1.2.0",
-  "release_date": "2026-12-09",
-  "force_update": false,
-  "edition": "commercial",
-  "title": "果粒短剧助手 v1.2.0 商业版",
-  "changelog": [
-    "新增 快手一键发布（单账号扫码长期免登，一键上传成品与封面，自动在「关联变现任务」随机选一个任务并勾选「内容为AI生成」提交发布）",
-    "新增 AI 高光开篇（黄金三秒）：内置本地 Whisper.net small 离线语音提词 + 视觉模型二阶段终审，自动从前 3 集最强高光处起切顺播",
-    "新增 AI 智能挑封面与结尾定格画面自动裁剪（自动识别并裁掉每集结尾静止帧，避免拼接处卡顿）",
-    "升级 三层安全架构与云端动态降痕配方：8 项动态去重配方由云端验真卡后加密下发，新增纯原生 x64 安全核与硬件指纹增强，后台封卡实时生效",
-    "优化 画面降痕编码提速约 2 倍，修复音频声道反相发闷、底噪沙沙声、低分辨率竖屏误删与进度条不刷新等问题"
-  ],
-  "min_supported_version": "1.1.0",
-  "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe",
-  "github_download_url": "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe",
-  "sha256": "7be1b2dea820c33954862898e458c5b19284bb4ec1dd8db9cfc074bbf9d76b97",
-  "single_exe": {
-    "file": "果粒短剧助手_v1.2.0.exe",
-    "size_mb": 138.7,
-    "sha256": "7be1b2dea820c33954862898e458c5b19284bb4ec1dd8db9cfc074bbf9d76b97",
-    "note": "商业版单文件：内置 ffmpeg 与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
-  },
-  "portable_zip": {
-    "file": "果粒短剧助手-CS.zip",
-    "size_mb": 133.8,
-    "sha256": "d953a46818ddcf4998693aed3e8388ec7125feed5cea281cb360e5829ccb7a75",
-    "note": "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
-  },
-  "license_server": "https://guli.xcbot.cyou",
-  "update_endpoint": "/update/check（服务端 data/update.json 维护公告，模板见 license-server/update.example.json）",
-  "announcement": null
+    "latest_version":  "1.2.0",
+    "release_date":  "2026-12-09",
+    "force_update":  false,
+    "edition":  "commercial",
+    "title":  "果粒短剧助手 v1.2.0 商业版",
+    "changelog":  [
+                      "新增 AI 高光开篇（黄金三秒）：内置本地 Whisper.net small 离线语音提词 + 视觉模型二阶段终审，自动从前 3 集最强高光处起切顺播",
+                      "新增 AI 智能挑封面与结尾定格画面自动裁剪（自动识别并裁掉每集结尾静止帧，避免拼接处卡顿）",
+                      "升级 三层安全架构与云端动态降痕配方：8 项动态去重配方由云端验真卡后加密下发，新增纯原生 x64 安全核与硬件指纹增强，后台封卡实时生效",
+                      "优化 画面降痕编码提速约 2 倍，修复音频声道反相发闷、底噪沙沙声、低分辨率竖屏误删与进度条不刷新等问题"
+                  ],
+    "min_supported_version":  "1.1.0",
+    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe",
+    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe",
+    "sha256":  "48b67512d06a86103148486976a38a22c081638de073bd2a9a9244a3d6a2e17b",
+    "single_exe":  {
+                       "file":  "果粒短剧助手_v1.2.0.exe",
+                       "size_mb":  138.7,
+                       "sha256":  "48b67512d06a86103148486976a38a22c081638de073bd2a9a9244a3d6a2e17b",
+                       "note":  "商业版单文件：内置 ffmpeg 与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
+                   },
+    "portable_zip":  {
+                         "file":  "果粒短剧助手-CS.zip",
+                         "size_mb":  133.8,
+                         "sha256":  "862aa5158c44af1eedecdb773141f8de40693f24fa88c22cabca4c1db4b010dd",
+                         "note":  "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
+                     },
+    "license_server":  "https://guli.xcbot.cyou",
+    "update_endpoint":  "/update/check（服务端 data/update.json 维护公告，模板见 license-server/update.example.json）",
+    "announcement":  null
 }
