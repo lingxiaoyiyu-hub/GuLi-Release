@@ -13,7 +13,7 @@
 ## ⬇ Download
 
 **[Download GuLi_v1.2.0.exe (GitHub Releases)](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe)**
-(138.7 MB | Windows 10/11 64-bit | Portable Single EXE with FFmpeg Embedded | SHA256: `48b67512d06a86103148486976a38a22c081638de073bd2a9a9244a3d6a2e17b`)
+(138.7 MB | Windows 10/11 64-bit | Portable Single EXE with FFmpeg Embedded | SHA256: `3e7450b2f0632c64117b63c7448b4e414369ff9912f6f87df528b867862e7d38`)
 
 > Fast Mirror (ModelScope): [果粒短剧助手_v1.2.0.exe](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe)
 > Official Website: <https://xcbot.cyou/> | ModelScope Page: <https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
