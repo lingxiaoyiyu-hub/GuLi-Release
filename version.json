@@ -14,17 +14,17 @@
   "min_supported_version": "1.1.0",
   "download_url": "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe",
   "github_download_url": "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe",
-  "sha256": "fcad8c59a81903f9a8172684e94e5b7d647aebde4fe9ee48f1f1600c8703c9e3",
+  "sha256": "7be1b2dea820c33954862898e458c5b19284bb4ec1dd8db9cfc074bbf9d76b97",
   "single_exe": {
     "file": "果粒短剧助手_v1.2.0.exe",
     "size_mb": 138.7,
-    "sha256": "fcad8c59a81903f9a8172684e94e5b7d647aebde4fe9ee48f1f1600c8703c9e3",
+    "sha256": "7be1b2dea820c33954862898e458c5b19284bb4ec1dd8db9cfc074bbf9d76b97",
     "note": "商业版单文件：内置 ffmpeg 与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
   },
   "portable_zip": {
     "file": "果粒短剧助手-CS.zip",
     "size_mb": 133.8,
-    "sha256": "1009697d6f0832b3f3ff891bacae946eefc0037b930d1c177ad94dea8402d9ba",
+    "sha256": "d953a46818ddcf4998693aed3e8388ec7125feed5cea281cb360e5829ccb7a75",
     "note": "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
   },
   "license_server": "https://guli.xcbot.cyou",

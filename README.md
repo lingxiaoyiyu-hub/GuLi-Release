@@ -9,7 +9,7 @@
 **[⬇ 国内极速直链（魔搭不限速）：下载 果粒短剧助手_v1.2.0.exe](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe)**
 
 **[⬇ GitHub Releases 下载：GuLi_v1.2.0.exe](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe)**
-（138.7 MB ｜ Windows 10/11 64 位 ｜ 免安装单文件，内置 ffmpeg ｜ SHA256: `fcad8c59a81903f9a8172684e94e5b7d647aebde4fe9ee48f1f1600c8703c9e3`）
+（138.7 MB ｜ Windows 10/11 64 位 ｜ 免安装单文件，内置 ffmpeg ｜ SHA256: `7be1b2dea820c33954862898e458c5b19284bb4ec1dd8db9cfc074bbf9d76b97`）
 
 > 官网与更多说明：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
 
