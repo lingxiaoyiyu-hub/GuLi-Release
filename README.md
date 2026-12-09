@@ -1,17 +1,22 @@
 # 果粒短剧助手 · 短剧批量剪辑去重与包装工具
 
+**简体中文** | [繁體中文](README_TW.md) | [English](README_EN.md)
+
+![Release](https://img.shields.io/github/v/release/lingxiaoyiyu-hub/GuLi-Release?label=%E7%89%88%E6%9C%AC)
+![下载量](https://img.shields.io/github/downloads/lingxiaoyiyu-hub/GuLi-Release/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F)
+![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%2F11%20x64-0078d4)
+
 > 面向短剧 / 漫剧推广场景的 Windows 桌面一体化工作台：支持 **全剧智能重组分集**、**云端 8 项动态画面降痕去重**、**AI 黄金三秒高光开篇（本地语音提词 + 视觉终审）**、**AI 智能挑封面与结尾定格自动裁**、**片尾引导卡 / 系统画外音 / 6 种四角水印**。一条 ffmpeg 滤镜图一次编码出片，GPU 硬件加速，免安装单文件，下载即用。
 
 ![果粒短剧助手 主界面](assets/ui.png)
 
 ## ⬇ 立即下载
 
-**[⬇ 国内极速直链（魔搭不限速）：下载 果粒短剧助手_v1.2.0.exe](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe)**
-
-**[⬇ GitHub Releases 下载：GuLi_v1.2.0.exe](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe)**
+**[下载 果粒短剧助手_v1.2.0.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe)**
 （138.7 MB ｜ Windows 10/11 64 位 ｜ 免安装单文件，内置 ffmpeg ｜ SHA256: `48b67512d06a86103148486976a38a22c081638de073bd2a9a9244a3d6a2e17b`）
 
-> 官网与更多说明：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
+> 国内网络下载慢？用魔搭镜像：[果粒短剧助手_v1.2.0.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe)
+> 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
 
 ## 三步上手
 
@@ -61,6 +66,8 @@
 支持 NVIDIA（NVENC）、AMD（AMF）和 Intel 核显（QSV）。点击主界面「检测」按钮即可查看本机可用编码器，无独显会自动回退 CPU 软编。
 
 ## 更新日志
+
+详见 [CHANGELOG.md](CHANGELOG.md)。
 
 - **v1.2.0**（2026-12-09）：新增 AI 高光开篇（内置本地 Whisper.net 离线语音提词 + 视觉模型二阶段选高光起点顺播）；新增 AI 智能挑封面与每集结尾定格画面自动裁剪；升级三层安全架构与云端动态降痕配方下发；降痕编码提速约 2 倍，并修复音频声道发闷、静音沙沙底噪、低分辨率竖屏误删与进度条不刷新等问题。
 - **v1.1.0**（2026-11-13）：新增 6 种印章风格视频水印（随机四角 / 统一左上角，默认关闭）；新增在线更新检查；优化 GPU 硬件加速路径，修复 720P 竖屏质检误删、混分辨率拼接失败与多路并发写坏进度文件等问题。
