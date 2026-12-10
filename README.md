@@ -12,10 +12,10 @@
 
 ## ⬇ 立即下载
 
-**[下载 果粒短剧助手_v1.2.0.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe)**
-（138.7 MB ｜ Windows 10/11 64 位 ｜ 免安装单文件，内置 ffmpeg ｜ SHA256: `3e7450b2f0632c64117b63c7448b4e414369ff9912f6f87df528b867862e7d38`）
+**[下载 果粒短剧助手_v1.2.1.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.1/GuLi_v1.2.1.exe)**
+（138.7 MB ｜ Windows 10/11 64 位 ｜ 免安装单文件，内置 ffmpeg ｜ SHA256: `414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d`）
 
-> 国内网络下载慢？用魔搭镜像：[果粒短剧助手_v1.2.0.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe)
+> 国内网络下载慢？用魔搭镜像：[果粒短剧助手_v1.2.1.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.1.exe)
 > 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
 
 ## 三步上手
@@ -69,7 +69,7 @@
 
 详见 [CHANGELOG.md](CHANGELOG.md)。
 
-- **v1.2.0**（2026-12-09）：新增 AI 高光开篇（内置本地 Whisper.net 离线语音提词 + 视觉模型二阶段选高光起点顺播）；新增 AI 智能挑封面与每集结尾定格画面自动裁剪；升级三层安全架构与云端动态降痕配方下发；降痕编码提速约 2 倍，并修复音频声道发闷、静音沙沙底噪、低分辨率竖屏误删与进度条不刷新等问题。
+- **v1.2.1**（2026-12-09）：新增 AI 高光开篇（内置本地 Whisper.net 离线语音提词 + 视觉模型二阶段选高光起点顺播）；新增 AI 智能挑封面与每集结尾定格画面自动裁剪；升级三层安全架构与云端动态降痕配方下发；降痕编码提速约 2 倍，并修复音频声道发闷、静音沙沙底噪、低分辨率竖屏误删与进度条不刷新等问题。
 - **v1.1.0**（2026-11-13）：新增 6 种印章风格视频水印（随机四角 / 统一左上角，默认关闭）；新增在线更新检查；优化 GPU 硬件加速路径，修复 720P 竖屏质检误删、混分辨率拼接失败与多路并发写坏进度文件等问题。
 
 ## 免责声明

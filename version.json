@@ -1,29 +1,30 @@
 {
-    "latest_version":  "1.2.0",
-    "release_date":  "2026-12-09",
+    "latest_version":  "1.2.1",
+    "release_date":  "2026-12-10",
     "force_update":  false,
     "edition":  "commercial",
-    "title":  "果粒短剧助手 v1.2.0 商业版",
+    "title":  "果粒短剧助手 v1.2.1 商业版",
     "changelog":  [
-                      "新增 AI 高光开篇（黄金三秒）：内置本地 Whisper.net small 离线语音提词 + 视觉模型二阶段终审，自动从前 3 集最强高光处起切顺播",
-                      "新增 AI 智能挑封面与结尾定格画面自动裁剪（自动识别并裁掉每集结尾静止帧，避免拼接处卡顿）",
-                      "升级 三层安全架构与云端动态降痕配方：8 项动态去重配方由云端验真卡后加密下发，新增纯原生 x64 安全核与硬件指纹增强，后台封卡实时生效",
-                      "优化 画面降痕编码提速约 2 倍，修复音频声道反相发闷、底噪沙沙声、低分辨率竖屏误删与进度条不刷新等问题"
+                      "提速 1080p 画面降痕实测提速约 3.5 倍（常规档全 YUV420P 极速管线 + 叠层预转 yuva420p + AMD AMF speed 档 + 封面并行抽帧）",
+                      "升级 AI 黄金开场为「边找边压」流式流水线 + 逐集早停（命中即跳后续提词）+ 本地默认 base 模型提速 3 倍，全面兼容思考推理大模型并支持镜头切换点吸附",
+                      "新增 快手多账号一键发布（下拉切换独立登录态、跨账号标绿防重、自动上传自定义封面与随机关联变现任务）",
+                      "升级 尾定格自动裁稳抓 1–2 秒短定格、外圈模糊收窄至 1.5%、单条视频统一水印风格、片头/片尾裁切默认改为 0.5 秒",
+                      "新增 自动记住卡密、主界面顶部点击一键换卡，以及正式付费卡每月免费自动换机 2 次"
                   ],
     "min_supported_version":  "1.1.0",
-    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.0.exe",
-    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.0/GuLi_v1.2.0.exe",
-    "sha256":  "3e7450b2f0632c64117b63c7448b4e414369ff9912f6f87df528b867862e7d38",
+    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.1.exe",
+    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.1/GuLi_v1.2.1.exe",
+    "sha256":  "414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d",
     "single_exe":  {
-                       "file":  "果粒短剧助手_v1.2.0.exe",
+                       "file":  "果粒短剧助手_v1.2.1.exe",
                        "size_mb":  138.7,
-                       "sha256":  "3e7450b2f0632c64117b63c7448b4e414369ff9912f6f87df528b867862e7d38",
+                       "sha256":  "414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d",
                        "note":  "商业版单文件：内置 ffmpeg 与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
                    },
     "portable_zip":  {
                          "file":  "果粒短剧助手-CS.zip",
                          "size_mb":  133.8,
-                         "sha256":  "9be1b8f6c9e26c5c8303c86a70daa86ad19a500e181b7be3d9c1eae000771e32",
+                         "sha256":  "5e1e11cda355511a5af9a066d5146e033801c90f1e26d2920a5c790009eacfa7",
                          "note":  "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
                      },
     "license_server":  "https://guli.xcbot.cyou",
