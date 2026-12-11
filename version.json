@@ -1,24 +1,21 @@
 {
-    "latest_version":  "1.2.1",
-    "release_date":  "2026-12-10",
+    "latest_version":  "1.2.2",
+    "release_date":  "2026-12-11",
     "force_update":  false,
     "edition":  "commercial",
-    "title":  "果粒短剧助手 v1.2.1 商业版",
+    "title":  "果粒短剧助手 v1.2.2 商业版",
     "changelog":  [
-                      "提速 1080p 画面降痕实测提速约 3.5 倍（常规档全 YUV420P 极速管线 + 叠层预转 yuva420p + AMD AMF speed 档 + 封面并行抽帧）",
-                      "升级 AI 黄金开场为「边找边压」流式流水线 + 逐集早停（命中即跳后续提词）+ 本地默认 base 模型提速 3 倍，全面兼容思考推理大模型并支持镜头切换点吸附",
-                      "新增 快手多账号一键发布（下拉切换独立登录态、跨账号标绿防重、自动上传自定义封面与随机关联变现任务）",
-                      "升级 尾定格自动裁稳抓 1–2 秒短定格、外圈模糊收窄至 1.5%、单条视频统一水印风格、片头/片尾裁切默认改为 0.5 秒",
-                      "新增 自动记住卡密、主界面顶部点击一键换卡，以及正式付费卡每月免费自动换机 2 次"
+                      "新增 软件内自助「购买卡密 ↗ / 续费 / 购卡 ↗」直达入口（登录窗、授权换卡窗、主界面临期或试用自动显示，正式卡有效期内自动隐藏不打扰）",
+                      "优化 主界面顶栏按钮间距与副标题排布，窄屏下各按钮与提示不再截断"
                   ],
     "min_supported_version":  "1.1.0",
-    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.1.exe",
-    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.1/GuLi_v1.2.1.exe",
-    "sha256":  "414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d",
+    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.2.exe",
+    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.2/GuLi_v1.2.2.exe",
+    "sha256":  "449f80ebd55371063ceb8ca8d562f3f73fca570a4b4ef4814a38c0125f7654e8",
     "single_exe":  {
-                       "file":  "果粒短剧助手_v1.2.1.exe",
+                       "file":  "果粒短剧助手_v1.2.2.exe",
                        "size_mb":  138.7,
-                       "sha256":  "414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d",
+                       "sha256":  "449f80ebd55371063ceb8ca8d562f3f73fca570a4b4ef4814a38c0125f7654e8",
                        "note":  "商业版单文件：内置 ffmpeg 与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
                    },
     "portable_zip":  {

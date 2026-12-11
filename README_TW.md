@@ -12,10 +12,10 @@
 
 ## ⬇ 立即下載
 
-**[下載 果粒短劇助手_v1.2.1.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.1/GuLi_v1.2.1.exe)**
-（138.7 MB ｜ Windows 10/11 64 位元 ｜ 免安裝單檔，內建 ffmpeg ｜ SHA256: `414ae7e7acc31d31a9906d3277899486fb946ff9f9c29097c5b45ea6984d071d`）
+**[下載 果粒短劇助手_v1.2.2.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.2/GuLi_v1.2.2.exe)**
+（138.7 MB ｜ Windows 10/11 64 位元 ｜ 免安裝單檔，內建 ffmpeg ｜ SHA256: `449f80ebd55371063ceb8ca8d562f3f73fca570a4b4ef4814a38c0125f7654e8`）
 
-> 備用高速鏡像（魔搭直鏈不限速）：[果粒短劇助手_v1.2.1.exe（ModelScope）](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.1.exe)
+> 備用高速鏡像（魔搭直鏈不限速）：[果粒短劇助手_v1.2.2.exe（ModelScope）](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.2.exe)
 > 官方網站：<https://xcbot.cyou/> ｜ 魔搭發佈頁：<https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
 
 ## 核心功能亮點
