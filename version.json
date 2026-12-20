@@ -1,28 +1,29 @@
 {
-    "latest_version":  "1.2.3",
-    "release_date":  "2026-12-18",
+    "latest_version":  "1.2.4",
+    "release_date":  "2026-12-20",
     "force_update":  false,
     "edition":  "commercial",
-    "title":  "果粒短剧助手 v1.2.3 商业版",
+    "title":  "果粒短剧助手 v1.2.4 商业版",
     "changelog":  [
-                      "升级 AI 高光开篇默认改为「仅第1集找高光，第2集起无缝剧情连贯」（一秒不跳过、整剧剧情完整，AI 耗时与 API 费用省 90%），并保留下拉可切回每集找高光",
-                      "新增 封面矢量花字引擎与「字体样式…」实时预览窗：内置 3 款免费可商用爆款字体（得意黑 / 站酷快乐体 / 马善政毛笔楷书）、支持选本机全部字体或导入 .ttf/.otf",
-                      "新增 6 套爆款封面花字配色预设（鎏金黄字黑边、白字红边、红底白字、燃向橙黄、霸总黑金、白字紫边）+ 自定义字色/描边色/字号与 / 自动双行排版"
+                      "新增「高光混剪」模式：支持自由设置单剧出片条数与每条时长区间（如 3/5/10 条、2~10 分钟），支持全剧 / 前50% / 前30%（防剧透）取材，由 AI 读台词自动挑出多个不重叠高潮连贯去水混剪，整句对齐不断台词，独立输出至 <剧名>_混剪 并可直接快手一键发布",
+                      "修复快手一键发布最后一步卡住需手动点「发布」的问题：兼容新版发布按钮结构与上传完成状态识别，并支持上传检测临时提示自动重试",
+                      "剧集列表左上角新增「全选 / 取消全选」勾选框并实时联动顶部勾选统计",
+                      "主界面精简瘦身：默认固定开启「智能取无字幕帧」，隐藏封面/片尾/水印低频微调框（封面高度保留在「字体样式…」实时预览窗里调），片尾长文案自动顺延防截断画外音"
                   ],
     "min_supported_version":  "1.1.0",
-    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.3.exe",
-    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.3/GuLi_v1.2.3.exe",
-    "sha256":  "11050c049c4233975299eeaff5368722414492a268aeac770a3d27bdd22b87ee",
+    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.4.exe",
+    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.4/GuLi_v1.2.4.exe",
+    "sha256":  "6700c3ddea0d572cb2c577d38ec081969588ac9e2c728b90ac0c5c21a161c191",
     "single_exe":  {
-                       "file":  "果粒短剧助手_v1.2.3.exe",
+                       "file":  "果粒短剧助手_v1.2.4.exe",
                        "size_mb":  145.0,
-                       "sha256":  "11050c049c4233975299eeaff5368722414492a268aeac770a3d27bdd22b87ee",
+                       "sha256":  "6700c3ddea0d572cb2c577d38ec081969588ac9e2c728b90ac0c5c21a161c191",
                        "note":  "商业版单文件：内置 ffmpeg、3 款商用免费封面字体与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
                    },
     "portable_zip":  {
                          "file":  "果粒短剧助手-CS.zip",
                          "size_mb":  146.4,
-                         "sha256":  "d91aea0d834d285d6f3b399063ff2a2afbff60f49ab183340c26d3603cdad76e",
+                         "sha256":  "bf517b51eb87987d96dbf56cd181b8a398856e78367dbe7c8e5752d103a3cfca",
                          "note":  "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
                      },
     "license_server":  "https://guli.xcbot.cyou",
