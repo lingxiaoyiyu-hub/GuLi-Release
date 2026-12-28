@@ -1,29 +1,29 @@
 {
-    "latest_version":  "1.2.7",
-    "release_date":  "2026-12-27",
+    "latest_version":  "1.3.0",
+    "release_date":  "2026-12-29",
     "force_update":  false,
     "edition":  "commercial",
-    "title":  "果粒短剧助手 v1.2.7 商业版",
+    "title":  "果粒短剧助手 v1.3.0 商业版",
     "changelog":  [
-                      "新增短剧提审用「成本配置比例情况报告」与「主体设置…」：内置官方标准 Word 模板，填一次账号主体、投资额、片酬占比、法人签名（支持直接输名字或上传签名图）及可选电子公章，每部剧自动填入新剧名、真实集数时长与日期，一键直出可编辑 Word (.docx) + 1654×2339 高清 A4 白底图 (.jpg)",
-                      "重磅新增「高星拉片架构·视频反推剧本」：表格行内新增「反推剧本 | ⚙」组合按钮支持多剧连续点击排队与自由选范围（全剧 / 前 N 集 / 指定区间），采用 ffmpeg 真实切镜 + 编号时间戳宫格联络表 + 离线语音真台词 + 跨集人物档案与前情记忆，同时导出带真实分镜缩略图的横版 Word 剧本 (.docx) 与 Markdown (.md)；核心拉片协议与 Word 合成已全量上云加密防破解",
-                      "封面全面升级为「整剧双比例总封面」与「智能海报模板」：每部剧只生成 1 套总封面（9:16 竖版 + 16:9 横版双出，含三格名场面拼贴与电影海报风，支持勾选「同步剧名」或自定义文案），「字体样式…」新增横版 16:9 实时预览；另新增独立「生成简介」开关、剪映草稿同步附带时间轴精确对齐的 1920×1080「第x集 剪映工程图.jpg」",
-                      "主界面极简升级：隐藏转码/检测/并发（默认自动 GPU 硬件加速 + 4 路并发）与提审自定义集数框（默认前 3 集），将「扫描素材 / 处理选中 / 停止」移至工作目录行右侧，操作动线更顺手；同步上线防破解安全监控与卡密作废秒生效机制"
+                      "重磅升级「三模式独立工作台」：全面拆分为【国内短剧】【海外短剧】【高光混剪】三个独立模式，各自独立输出目录（<剧名> / <剧名>_海外 / <剧名>_混剪）与独立列表状态互不干扰；国内与海外模式均支持自由关闭「重新拆集」实现 1:1 逐集纯降痕，国内短剧保留片尾引导与视频水印",
+                      "新增「海外短剧多语字幕译制烧录」：自动识别有/无外挂 SRT/ASS 字幕——有外挂字幕自动输出双语字幕（上译下原），无外挂字幕自动离线语音提词 + 像素/视觉双引擎检测原片硬字幕位置并动态上方避让叠译（防重叠），且与 3 段微变速精确时间对齐零漂移；出海英文模式支持纯英文权利声明 PDF 隔离输出",
+                      "重磅新增「AI 电影海报双版直出」与「9 帧逐帧锁脸美术资产图」：默认预填 Agnes Image 2.5 Flash 免费生图通道（模型设置自带免费申请直达链接，未配 Key 自动降级本地高清双版海报），支持原片去字人像图生图重绘 9:16 + 16:9 电影海报，以及 9 帧抽样 + 媒介锁定（真人/2D/3D）+ 逐帧绑定的 6 项前期美术资产图与总览板；制作过程图同步升级至 2× Retina 超清（3200×2980）",
+                      "全新极简卡片式「账号登录窗」与主界面交互全面打磨：去除机器码噪音与冗长文案、嵌入高清官方 Logo；顶栏独立「模型设置」入口带缺 Key 琥珀角标与一键弹窗引导，启动后台自动预热本地语音模型，剧集列表支持横向滚轮与目录变化自动刷新；全套 27 条核心 AI 提示词全面上云 RSA+AES-GCM 加密下发，客户端零明文防破解"
                   ],
     "min_supported_version":  "1.1.0",
-    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.2.7.exe",
-    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.2.7/GuLi_v1.2.7.exe",
-    "sha256":  "c322a9f545d88ebd9b62628e9ffaf7797aa27d68ad5971e5666496290e935802",
+    "download_url":  "https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.3.0.exe",
+    "github_download_url":  "https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.3.0/GuLi_v1.3.0.exe",
+    "sha256":  "2f7b493badb29ce8d7053fca7db6d59175de41d74447b01574db835ccdab1afd",
     "single_exe":  {
-                       "file":  "果粒短剧助手_v1.2.7.exe",
-                       "size_mb":  145.2,
-                       "sha256":  "c322a9f545d88ebd9b62628e9ffaf7797aa27d68ad5971e5666496290e935802",
+                       "file":  "果粒短剧助手_v1.3.0.exe",
+                       "size_mb":  149.7,
+                       "sha256":  "2f7b493badb29ce8d7053fca7db6d59175de41d74447b01574db835ccdab1afd",
                        "note":  "商业版单文件：内置 ffmpeg、3 款商用免费封面字体与原生安全核，双击即用；首次处理时自动释放组件到 %LOCALAPPDATA%\\GuLi\\bin（约 3-5 秒，仅一次）"
                    },
     "portable_zip":  {
                          "file":  "果粒短剧助手-CS.zip",
-                         "size_mb":  146.6,
-                         "sha256":  "3de1df71a5170390593901199a7a6dec994cfcf63d081bddfe78c68b1812cb5b",
+                         "size_mb":  151.1,
+                         "sha256":  "eeee273b765b0bd519f44298df5ed48b04ed66def12cff659437687488f6cd8c",
                          "note":  "绿色版：exe + Assets\\ffmpeg.exe，启动最快，给需要改配置的高级用户（仅自有渠道分发，不上公开仓库）"
                      },
     "license_server":  "https://guli.xcbot.cyou",
