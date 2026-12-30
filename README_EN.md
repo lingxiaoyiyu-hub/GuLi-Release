@@ -12,10 +12,10 @@
 
 ## ⬇ Download
 
-**[Download GuLi_v1.3.0.exe (GitHub Releases)](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.3.0/GuLi_v1.3.0.exe)**
-(149.7 MB | Windows 10/11 64-bit | Portable Single EXE with FFmpeg Embedded | SHA256: `2f7b493badb29ce8d7053fca7db6d59175de41d74447b01574db835ccdab1afd`)
+**[Download GuLi_v1.3.1.exe (GitHub Releases)](https://github.com/lingxiaoyiyu-hub/GuLi-Release/releases/download/v1.3.1/GuLi_v1.3.1.exe)**
+(149.7 MB | Windows 10/11 64-bit | Portable Single EXE with FFmpeg Embedded | SHA256: `d3b2a3e6b87fc0a1ddbb74f2bffec0db5378011b58bf813220b0ba82b3b85900`)
 
-> Fast Mirror (ModelScope): [果粒短剧助手_v1.3.0.exe](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.3.0.exe)
+> Fast Mirror (ModelScope): [果粒短剧助手_v1.3.1.exe](https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases/resolve/master/%E6%9E%9C%E7%B2%92%E7%9F%AD%E5%89%A7%E5%8A%A9%E6%89%8B_v1.3.1.exe)
 > Official Website: <https://xcbot.cyou/> | ModelScope Page: <https://www.modelscope.cn/models/lingxiaoyiyu/guli-releases>
 
 ## Key Features
@@ -34,7 +34,7 @@
 
 ## Quick Start
 
-1. Download and double-click `GuLi_v1.3.0.exe` (if Windows SmartScreen prompts, click **More info → Run anyway**).
+1. Download and double-click `GuLi_v1.3.1.exe` (if Windows SmartScreen prompts, click **More info → Run anyway**).
 2. Copy the hardware **Machine Code** from the login dialog to activate your license key.
 3. Choose your drama folder, select series, and click **Process Selected** — outputs are saved to `_cs_transcode` inside the source directory.
 
